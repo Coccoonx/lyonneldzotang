@@ -1,0 +1,11 @@
+# Tout exclure du contexte de build, puis n'autoriser que les fichiers du site.
+*
+!index.html
+!en-ca.html
+!styles.css
+!script.js
+!theme-init.js
+!favicon.svg
+!assets
+assets/lyonnel-portrait2.jpg
+assets/badges/provenance.json

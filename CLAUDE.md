@@ -11,7 +11,7 @@ Static personal portfolio site for Lyonnel Dzotang Tchassen (Senior IT Developer
 There is no build/lint/test tooling in this repo (no `package.json`). Development is edit-and-preview:
 
 - Preview locally: open `index.html` / `en-ca.html` directly in a browser, or serve the directory with any static file server (e.g. `npx serve .`).
-- Docker: `docker build -t lyonneldzotang .` then `docker run -p 8080:80 lyonneldzotang` serves the site via nginx (`Dockerfile` just copies the repo root into `/usr/share/nginx/html`).
+- Docker: `docker build -t lyonneldzotang .` then `docker run -p 8080:80 lyonneldzotang` serves the site via nginx (`Dockerfile` copies an explicit list of site files and `.dockerignore` excludes everything else, so internal files and `.git` are never published: add any new public file to both).
 
 ## Architecture
 
