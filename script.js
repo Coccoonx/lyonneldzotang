@@ -96,9 +96,9 @@
     link.addEventListener('click', () => track('contact_click', { method: 'email' }));
   });
 
-  document.querySelectorAll('.project-card a').forEach(link => {
+  document.querySelectorAll('.project-card a, .achievement a').forEach(link => {
     link.addEventListener('click', () => {
-      const card = link.closest('.project-card');
+      const card = link.closest('.project-card, .achievement');
       const title = card ? card.querySelector('.project-title') : null;
       track('project_click', {
         project_name: title ? title.textContent.trim() : 'unknown',
