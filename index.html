@@ -35,9 +35,10 @@
       <a href="#home" class="nav-logo">LDT<span>.</span></a>
       <ul class="nav-links">
         <li><a href="#about">À propos</a></li>
+        <li data-variant="management"><a href="#achievements">Réalisations</a></li>
         <li><a href="#skills">Compétences</a></li>
         <li><a href="#experience">Expérience</a></li>
-        <li><a href="#projects"><span data-variant="all tech">Projets</span><span data-variant="management">Réalisations</span></a></li>
+        <li data-variant="all tech"><a href="#projects">Projets</a></li>
         <li><a href="#contact" class="nav-cta">Contact</a></li>
       </ul>
       <div class="nav-right">
@@ -58,9 +59,10 @@
   <!-- Mobile drawer -->
   <nav class="mobile-menu" id="mobileMenu" aria-label="Menu mobile">
     <a href="#about" class="mobile-link">À propos</a>
+    <a href="#achievements" class="mobile-link" data-variant="management">Réalisations</a>
     <a href="#skills" class="mobile-link">Compétences</a>
     <a href="#experience" class="mobile-link">Expérience</a>
-    <a href="#projects" class="mobile-link"><span data-variant="all tech">Projets</span><span data-variant="management">Réalisations</span></a>
+    <a href="#projects" class="mobile-link" data-variant="all tech">Projets</a>
     <a href="#contact" class="mobile-cta">Contact</a>
     <p class="mobile-menu-divider">Langue</p>
     <a href="en-ca.html" class="mobile-link">English (CA)</a>
@@ -82,7 +84,6 @@
             <p class="hero-focus" data-variant="all">Conception logicielle · Cloud · Leadership d’équipe</p>
             <p class="hero-focus" data-variant="tech">Conception logicielle · Cloud · IA</p>
             <p class="hero-focus" data-variant="management">Leader en innovation et transformation numériques</p>
-            <p class="hero-keywords" data-variant="management">Leadership d’équipe · Transformation organisationnelle · Performance opérationnelle</p>
             <div class="hero-actions">
               <a href="#about" class="btn btn-primary">À propos de moi <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a>
               <a href="#experience" class="btn btn-outline">Mon parcours <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a>
@@ -102,8 +103,26 @@
     <div class="container">
       <div class="about-inner">
         <div class="about-text">
+          <div class="about-heading">
           <h2 class="section-title">À propos <span>de moi</span></h2>
           <p class="section-subtitle">Consultant senior · CGI, Québec, Canada</p>
+          </div>
+          <div class="about-story">
+          <p data-variant="management">
+            Fort de plus de onze années d'expérience en technologies de l'information, j'ai évolué dans des environnements variés, allant de l'entrepreneuriat aux grandes organisations, en passant par des projets de transformation numérique.
+          </p>
+          <p data-variant="management">
+            Mon parcours m'a amené à créer des produits numériques, à encadrer des équipes, à accompagner des organisations dans l'évolution de leurs pratiques et à contribuer aux décisions de gestion.
+          </p>
+          <p data-variant="management">
+            Au fil de ces expériences, j'ai développé un intérêt particulier pour la manière dont les technologies peuvent améliorer le fonctionnement des organisations et le quotidien des personnes.
+          </p>
+          <p data-variant="management">
+            C'est dans cette perspective que s'inscrit aujourd'hui mon évolution professionnelle.
+          </p>
+          <p data-variant="management">
+            L'humain au cœur de l'action.
+          </p>
           <p data-variant="all tech">
             Je suis Lyonnel Dzotang Tchassen, consultant senior basé à <strong>Québec, Canada</strong>.
             Issu du Master MIAGE de l'<strong>Université de Douala</strong> et certifié <strong>AWS</strong>,
@@ -116,23 +135,12 @@
             mets en place des pipelines <strong>CI/CD</strong> avec GitLab et Terraform, et accompagne l'adoption
             des outils d'IA dans l'équipe.
           </p>
-          <p data-variant="management">
-            Fort de plus de onze années d'expérience en technologies de l'information, j'accompagne les organisations dans l'exploitation du numérique comme levier de transformation, d'innovation et de performance opérationnelle.
-          </p>
-          <p data-variant="management">
-            Mon parcours, à la croisée de l'entrepreneuriat, de l'ingénierie logicielle et de la gestion, m'a amené à encadrer des équipes, gérer des ressources, accompagner des transformations métiers et contribuer aux mécanismes de gouvernance et de prise de décision.
-          </p>
-          <p data-variant="management">
-            Je privilégie une approche de l'innovation fondée sur la compréhension des enjeux d'affaires, l'expérimentation, la mobilisation des personnes et la recherche de résultats tangibles.
-          </p>
-          <p data-variant="management">
-            <strong>Ma conviction :</strong> la réussite d'une transformation numérique repose autant sur les personnes et les décisions que sur les technologies employées. L'humain au cœur de l'action.
-          </p>
           <p data-variant="all tech">
             "L'humain au cœur de l'action" est un slogan qui correspond parfaitement à mes aspirations.
           </p>
+          </div>
         </div>
-        <div class="about-highlights">
+        <div class="about-highlights" data-variant="all tech">
           <div class="highlight-item" data-variant="all tech">
             <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="7" width="10" height="10" rx="1"/><path d="M9 7V3M15 7V3M9 21v-4M15 21v-4M7 9H3M7 15H3M21 9h-4M21 15h-4"/></svg>
             <div>
@@ -175,76 +183,114 @@
               <p>Équipe de huit personnes : embauche, évaluation, répartition du travail · Tech Lead d'une équipe de six · Recrutement</p>
             </div>
           </div>
-          <div class="highlight-item" data-variant="management">
-            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3 20a6 6 0 0 1 12 0"/><path d="M16 5.5a3 3 0 0 1 0 5M18 20a6 6 0 0 0-3-5.2"/></svg>
-            <div>
-              <h3>Leadership et développement des équipes</h3>
-              <p>Équipe de huit personnes encadrée en contexte entrepreneurial · Leadership fonctionnel d'une équipe de six</p>
-            </div>
-          </div>
-          <div class="highlight-item" data-variant="management">
-            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 21h4"/><path d="M8.5 15a6 6 0 1 1 7 0c-.6.5-1 1.2-1 2h-5c0-.8-.4-1.5-1-2Z"/></svg>
-            <div>
-              <h3>Innovation et adoption technologique</h3>
-              <p>Validation de concepts, évaluation économique des solutions et adoption de l'intelligence artificielle</p>
-            </div>
-          </div>
-          <div class="highlight-item" data-variant="management">
-            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12a8 8 0 0 1-14 5.3M4 12a8 8 0 0 1 14-5.3"/><path d="M18 3v4h-4M6 21v-4h4"/></svg>
-            <div>
-              <h3>Transformation numérique et conduite du changement</h3>
-              <p>Dématérialisation des activités, formation et accompagnement des utilisateurs dans le transport et le commerce extérieur</p>
-            </div>
-          </div>
-          <div class="highlight-item" data-variant="management">
-            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="4" width="14" height="17" rx="1.5"/><path d="M9 4V3h6v1M9 10h6M9 14h6M9 18h3"/></svg>
-            <div>
-              <h3>Gouvernance et pilotage des ressources</h3>
-              <p>Portefeuille de huit projets · Analyse des budgets et des risques · Préparation des décisions des comités</p>
-            </div>
-          </div>
-          <div class="highlight-item" data-variant="management">
-            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h16"/><path d="M7 16v-4M12 16V8M17 16v-7"/></svg>
-            <div>
-              <h3>Performance opérationnelle et aide à la décision</h3>
-              <p>Indicateurs de performance et tableaux de bord au service des décisions de la direction</p>
-            </div>
-          </div>
         </div>
       </div>
-      <ul class="profile-facts" data-variant="management"><li><strong>11+</strong> années d’expérience</li><li><strong>8</strong> projets suivis au sein d’un PMO</li><li><strong>8</strong> personnes encadrées en contexte entrepreneurial</li></ul>
       <ul class="profile-facts" data-variant="all tech"><li><strong>11+</strong> années d’expérience</li><li><strong>15+</strong> projets réalisés</li><li><strong>9</strong> certifications</li></ul>
-      <div class="about-contact" id="contact">
-        <div class="about-contact-intro">
-          <h3 class="about-contact-title">Me contacter</h3>
-          <p>
-            Un projet, une opportunité ou simplement envie d'échanger ? Écrivez-moi, je vous répondrai avec plaisir.
-            Mon CV détaillé est disponible sur demande.
-          </p>
+    </div>
+  </section>
+
+  <!-- ========== ACHIEVEMENTS (Management) ========== -->
+  <section class="section" id="achievements" data-variant="management">
+    <div class="container">
+      <h2 class="section-title">Réalisations <span>et impacts</span></h2>
+      <p class="section-subtitle">Six situations concrètes de mon parcours</p>
+      <article class="achievement">
+        <div class="achievement-heading">
+          <h3 class="project-title">Évaluer une solution d'IA avant de la déployer</h3>
         </div>
-        <div class="about-contact-links">
-          <div class="contact-primary">
-            <a href="mailto:dtlyonnel@gmail.com" class="btn btn-primary">
-              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
-              dtlyonnel@gmail.com
-            </a>
-          </div>
-          <div class="contact-secondary">
-            <a href="https://github.com/Coccoonx" target="_blank" rel="noopener" class="contact-link-item">
-              <svg class="icon" width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
-              <span>github.com/Coccoonx</span>
-            </a>
-            <a href="https://www.linkedin.com/in/lyonnel-dzotang-tchassen-37bb85104/" target="_blank" rel="noopener" class="contact-link-item">
-              <svg class="icon" width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
-              <span>LinkedIn — Lyonnel Dzotang Tchassen</span>
-            </a>
-            <p class="contact-location">
-              <svg class="icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
-              <span>Québec, Québec, Canada</span>
-            </p>
-          </div>
+        <div class="achievement-body">
+          <dl class="achievement-facts">
+            <div><dt>Le problème</dt><dd>Dans un contexte bancaire, une solution de réconciliation de données exploitant l'IA devait être évaluée avant un éventuel déploiement.</dd></div>
+            <div><dt>Mon rôle</dt><dd>J'ai évalué la solution sur les plans technique et économique, puis formulé une recommandation.</dd></div>
+            <div><dt>Le résultat</dt><dd>La solution était techniquement faisable. Au vu de ses coûts d'exploitation, j'ai recommandé de ne pas poursuivre le déploiement.</dd></div>
+          </dl>
+          <details class="achievement-more">
+            <summary aria-label="Voir les actions : Évaluer une solution d'IA avant de la déployer">Voir les actions</summary>
+            <p>Essais de la solution, puis analyse de ses coûts d'exploitation.</p>
+          </details>
         </div>
-      </div>
+      </article>
+      <article class="achievement">
+        <div class="achievement-heading">
+          <h3 class="project-title">Introduire l'IA dans une équipe de développement</h3>
+        </div>
+        <div class="achievement-body">
+          <dl class="achievement-facts">
+            <div><dt>Le problème</dt><dd>Intégrer des outils d'IA au développement, à l'analyse et aux tests demande à une équipe de revoir ses habitudes.</dd></div>
+            <div><dt>Mon rôle</dt><dd>J'ai accompagné l'équipe dans la prise en main de ces outils, sans lien hiérarchique.</dd></div>
+          </dl>
+          <details class="achievement-more">
+            <summary aria-label="Voir les actions : Introduire l'IA dans une équipe de développement">Voir les actions</summary>
+            <p>Partage de connaissances et échanges sur les usages pertinents.</p>
+          </details>
+        </div>
+      </article>
+      <article class="achievement">
+        <div class="achievement-heading">
+          <h3 class="project-title">Mesurer les délais pour mieux décider</h3>
+        </div>
+        <div class="achievement-body">
+          <dl class="achievement-facts">
+            <div><dt>Le problème</dt><dd>Au GUCE, il fallait suivre les délais à partir de données et repérer les dysfonctionnements.</dd></div>
+            <div><dt>Mon rôle</dt><dd>En appui au chef de service, j'ai défini les indicateurs et mis en place les tableaux de bord.</dd></div>
+            <div><dt>Le résultat</dt><dd>Les tableaux de bord ont servi à définir des actions correctives et les prochaines cibles.</dd></div>
+          </dl>
+          <details class="achievement-more">
+            <summary aria-label="Voir les actions : Mesurer les délais pour mieux décider">Voir les actions</summary>
+            <p>Comparaison des outils d'intelligence décisionnelle, définition des indicateurs et mise en place de Power BI.</p>
+          </details>
+        </div>
+      </article>
+      <article class="achievement">
+        <div class="achievement-heading">
+          <h3 class="project-title">Numériser des documents de transport</h3>
+        </div>
+        <div class="achievement-body">
+          <dl class="achievement-facts">
+            <div><dt>Le problème</dt><dd>La dématérialisation des documents de transport modifiait des habitudes de travail établies.</dd></div>
+            <div><dt>Mon rôle</dt><dd>J'ai participé au projet et accompagné les utilisateurs.</dd></div>
+            <div><dt>Le résultat</dt><dd>Les utilisateurs ont été formés et la solution a été adaptée aux réalités du terrain.</dd></div>
+          </dl>
+          <details class="achievement-more">
+            <summary aria-label="Voir les actions : Numériser des documents de transport">Voir les actions</summary>
+            <p>Analyse des pratiques de travail, formation, coaching et ajustement de la solution.</p>
+          </details>
+        </div>
+      </article>
+      <article class="achievement">
+        <div class="achievement-heading">
+          <h3 class="project-title">Encadrer une équipe technique dans une jeune entreprise</h3>
+        </div>
+        <div class="achievement-body">
+          <dl class="achievement-facts">
+            <div><dt>Le problème</dt><dd>MyBonWays, que j'ai cofondée, devait développer son produit avec des ressources limitées.</dd></div>
+            <div><dt>Mon rôle</dt><dd>J'ai identifié les besoins, recruté, réparti le travail et géré le budget technique.</dd></div>
+            <div><dt>Le résultat</dt><dd>Une équipe allant jusqu'à huit personnes, stagiaire et prestataires compris, a travaillé au lancement du produit.</dd></div>
+          </dl>
+          <details class="achievement-more">
+            <summary aria-label="Voir les actions : Encadrer une équipe technique dans une jeune entreprise">Voir les actions</summary>
+            <p>Formation, travail collaboratif et suivi régulier pour développer les compétences de l'équipe.</p>
+          </details>
+        </div>
+      </article>
+      <article class="achievement">
+        <div class="achievement-heading">
+          <h3 class="project-title">Namoony, comprendre où va l'argent du foyer</h3>
+            <p class="achievement-link"><a href="https://namoony.lyonneldzotang.com/" target="_blank" rel="noopener">Découvrir Namoony</a></p>
+        </div>
+        <div class="achievement-body">
+          <dl class="achievement-facts">
+            <div><dt>Le problème</dt><dd>Un relevé bancaire indique combien on a dépensé, mais rarement pour quels articles.</dd></div>
+            <div><dt>Mon rôle</dt><dd>J'ai défini la proposition de valeur et conçu le produit.</dd></div>
+            <div><dt>Le résultat</dt><dd>L'application est en ligne. Elle analyse chaque article des reçus, première étape vers un copilote financier familial.</dd></div>
+          </dl>
+          <details class="achievement-more">
+            <summary aria-label="Voir les actions : Namoony, comprendre où va l'argent du foyer">Voir les actions</summary>
+            <p>Conception de l'application, recours à l'IA pour en simplifier l'usage et validation progressive des usages.</p>
+          </details>
+        </div>
+      </article>
+      <p class="projects-note">Mes projets techniques sont présentés à part. <button type="button" class="profile-jump" data-profile-set="tech" data-profile-goto="projects">Voir mes projets techniques</button></p>
     </div>
   </section>
 
@@ -256,7 +302,7 @@
       <h2 class="section-title" data-variant="tech">Compétences <span>techniques</span></h2>
       <p class="section-subtitle" data-variant="tech">Technologies et outils utilisés dans mes projets</p>
       <h2 class="section-title" data-variant="management">Compétences <span>de gestion</span></h2>
-      <p class="section-subtitle" data-variant="management">Pratiques de gestion et de leadership exercées dans mes postes</p>
+      <p class="section-subtitle" data-variant="management">Pratiques exercées dans mes différents postes</p>
 
       <div class="skills-core" data-variant="all tech">
         <p class="skills-core-label">Stack principale</p>
@@ -284,11 +330,9 @@
             <h3 class="skill-cat-title">Leadership et développement des équipes</h3>
           </div>
           <ul class="skill-list">
-            <li>Recrutement et intégration des collaborateurs</li>
+            <li>Recrutement et intégration</li>
             <li>Encadrement et délégation</li>
-            <li>Accompagnement et développement des compétences</li>
-            <li>Mobilisation des équipes</li>
-            <li>Leadership transversal</li>
+            <li>Développement des compétences</li>
           </ul>
         </div>
         <div class="skill-category">
@@ -297,10 +341,8 @@
             <h3 class="skill-cat-title">Innovation et adoption technologique</h3>
           </div>
           <ul class="skill-list">
-            <li>Identification des opportunités d'innovation</li>
             <li>Expérimentation et validation de concepts</li>
-            <li>Évaluation de la pertinence économique des solutions</li>
-            <li>Innovation produit</li>
+            <li>Évaluation économique des solutions</li>
             <li>Adoption de l'intelligence artificielle</li>
           </ul>
         </div>
@@ -312,9 +354,7 @@
           <ul class="skill-list">
             <li>Analyse des processus métiers</li>
             <li>Dématérialisation des activités</li>
-            <li>Accompagnement des utilisateurs</li>
-            <li>Gestion des résistances au changement</li>
-            <li>Formation et adoption de nouvelles pratiques</li>
+            <li>Formation et accompagnement des utilisateurs</li>
           </ul>
         </div>
         <div class="skill-category">
@@ -326,8 +366,6 @@
             <li>Suivi de portefeuilles de projets</li>
             <li>Analyse et suivi budgétaire</li>
             <li>Gestion des risques</li>
-            <li>Coordination des parties prenantes</li>
-            <li>Préparation des décisions et reddition de comptes</li>
             <li>Gouvernance des données</li>
           </ul>
         </div>
@@ -337,11 +375,9 @@
             <h3 class="skill-cat-title">Performance opérationnelle et aide à la décision</h3>
           </div>
           <ul class="skill-list">
-            <li>Définition d'indicateurs de performance</li>
-            <li>Pilotage par les données</li>
-            <li>Identification des dysfonctionnements opérationnels</li>
+            <li>Définition d'indicateurs</li>
             <li>Tableaux de bord décisionnels</li>
-            <li>Contribution à la définition d'actions correctives</li>
+            <li>Identification des dysfonctionnements</li>
           </ul>
         </div>
       </div>
@@ -523,101 +559,6 @@
           </div>
         </div>
       </details>
-
-      <!-- Credentials are issued proof, a different content type from a
-           self-reported skill — kept out of the skill-tag grid above. -->
-      <div class="credentials">
-        <h3 class="credentials-title">Certifications & formation</h3>
-        <div class="credentials-columns">
-          <div>
-            <p class="credentials-group-title">Certifications</p>
-            <div class="cert-list">
-              <div class="cert-item" data-profiles="tech">
-                <div class="cert-badge-tile"><img class="cert-badge-img" src="assets/badges/certification-1.png" alt="Badge AWS Solutions Architect Associate" loading="lazy" decoding="async" /></div>
-                <div>
-                  <strong>AWS Certified Solutions Architect — Associate</strong>
-                  <small>Amazon Web Services · Émise en oct. 2025</small>
-                </div>
-              </div>
-              <div class="cert-item" data-profiles="management">
-                <div class="cert-badge-tile"><img class="cert-badge-img" src="assets/badges/certification-2.svg" alt="Badge Google Project Management" loading="lazy" decoding="async" /></div>
-                <div>
-                  <strong>Foundations of Project Management</strong>
-                  <small>Google · Émise en juil. 2023</small>
-                </div>
-              </div>
-              <div class="cert-item" data-profiles="management">
-                <div class="cert-badge-tile"><img class="cert-badge-img" src="assets/badges/certification-3.svg" alt="Badge ITC Supply Chain Management" loading="lazy" decoding="async" /></div>
-                <div>
-                  <strong>Introduction to Supply Chain Management</strong>
-                  <small>ITC SME Trade Academy · Émise en sept. 2020</small>
-                </div>
-              </div>
-              <div class="cert-item" data-profiles="management">
-                <div class="cert-badge-tile"><img class="cert-badge-img" src="assets/badges/certification-4.svg" alt="Badge ITC Trade Flows" loading="lazy" decoding="async" /></div>
-                <div>
-                  <strong>How to Analyse Trade Flows</strong>
-                  <small>ITC SME Trade Academy · Émise en août 2020</small>
-                </div>
-              </div>
-              <div class="cert-item" data-profiles="management">
-                <div class="cert-badge-tile"><img class="cert-badge-img" src="assets/badges/certification-5.svg" alt="Badge ITC Trade Facilitation" loading="lazy" decoding="async" /></div>
-                <div>
-                  <strong>Introduction à l'Accord de l'OMC sur la facilitation des échanges</strong>
-                  <small>ITC SME Trade Academy · Émise en août 2020</small>
-                </div>
-              </div>
-              <div class="cert-item" data-profiles="tech">
-                <div class="cert-badge-tile"><img class="cert-badge-img" src="assets/badges/certification-6.png" alt="Badge AWS Cloud Practitioner" loading="lazy" decoding="async" /></div>
-                <div>
-                  <strong>AWS Certified Cloud Practitioner</strong>
-                  <small>Amazon Web Services · Émise en juil. 2024</small>
-                </div>
-              </div>
-              <div class="cert-item" data-profiles="management">
-                <div class="cert-badge-tile"><img class="cert-badge-img" src="assets/badges/certification-7.svg" alt="Badge Scrum Fundamentals" loading="lazy" decoding="async" /></div>
-                <div>
-                  <strong>Scrum Fundamentals Certified</strong>
-                  <small>Vabro.ai et VMEdu.com · Émise en avr. 2019</small>
-                </div>
-              </div>
-              <div class="cert-item" data-profiles="tech">
-                <div class="cert-badge-tile"><img class="cert-badge-img" src="assets/badges/certification-8.png" alt="Badge Oracle OCP" loading="lazy" decoding="async" /></div>
-                <div>
-                  <strong>Oracle Certified Professional</strong>
-                  <small>Java SE 7 Programmer · Oracle · Émise en juin 2015</small>
-                </div>
-              </div>
-              <div class="cert-item" data-profiles="tech">
-                <div class="cert-badge-tile"><img class="cert-badge-img" src="assets/badges/certification-9.png" alt="Badge Oracle OCA" loading="lazy" decoding="async" /></div>
-                <div>
-                  <strong>Oracle Certified Associate</strong>
-                  <small>Java SE 7 Programmer · Oracle · Émise en mars 2015</small>
-                </div>
-              </div>
-            </div>
-          </div>
-          <div>
-            <p class="credentials-group-title">Formations académiques</p>
-            <div class="cert-list">
-              <div class="cert-item">
-                <div class="cert-badge-tile cert-badge-tile--icon"><svg class="cert-badge-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5V6a2 2 0 0 1 2-2h13a1 1 0 0 1 1 1v13.5"/><path d="M4 19.5A1.5 1.5 0 0 1 5.5 18H20"/><path d="M8 7h8M8 11h6"/></svg></div>
-                <div>
-                  <strong>Master MIAGE — Méthodes informatiques appliquées à la gestion des entreprises</strong>
-                  <small>Université de Douala · 2020 – 2023 · Mémoire : outil d'aide à la décision pour le suivi de la dématérialisation des procédures du commerce extérieur (Power BI, GUCE)</small>
-                </div>
-              </div>
-              <div class="cert-item">
-                <div class="cert-badge-tile cert-badge-tile--icon"><svg class="cert-badge-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5V6a2 2 0 0 1 2-2h13a1 1 0 0 1 1 1v13.5"/><path d="M4 19.5A1.5 1.5 0 0 1 5.5 18H20"/><path d="M8 7h8M8 11h6"/></svg></div>
-                <div>
-                  <strong>Licence en informatique</strong>
-                  <small>Université de Dschang · 2010 – 2014</small>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
     </div>
   </section>
   <!-- ========== EXPÉRIENCE ========== -->
@@ -647,10 +588,8 @@
               <li>Participation au recrutement : évaluation technique d'une dizaine de candidats.</li>
             </ul>
             <ul class="timeline-tasks" data-variant="management">
-              <li>Coordination avec les parties prenantes : équipes produit, assurance qualité et DevOps.</li>
-              <li>Participation au recrutement : évaluation technique d'une dizaine de candidats.</li>
-              <li>Partage des connaissances et mobilisation des consultants autour de nouvelles pratiques.</li>
-              <li>Contribution à la qualité et à la traçabilité des données dans un cadre réglementaire exigeant.</li>
+              <li>Participé au recrutement : évaluation technique d'une dizaine de candidats.</li>
+              <li>Contribué à la qualité et à la traçabilité des données dans un cadre réglementé.</li>
             </ul>
             <div class="timeline-role-block" data-profiles="tech management">
               <h4 class="timeline-role">Tech Lead</h4>
@@ -661,10 +600,9 @@
                 <li>Accompagnement de l'adoption des outils d'intelligence artificielle dans les pratiques de l'équipe.</li>
               </ul>
               <ul class="timeline-tasks" data-variant="management">
-                <li>Leadership fonctionnel d'une équipe de six personnes, sans lien hiérarchique.</li>
-                <li>Accompagnement des collaborateurs et facilitation de la résolution des blocages.</li>
-                <li>Contribution aux décisions de conception en conciliant qualité, évolution des solutions et besoins des parties prenantes.</li>
-                <li>Accompagnement de l'adoption de l'intelligence artificielle dans les pratiques de l'équipe.</li>
+                <li>Accompagner les membres de l'équipe, sans lien hiérarchique, et aider à lever les blocages.</li>
+                <li>Contribuer aux décisions de conception avec les équipes produit, assurance qualité et DevOps.</li>
+                <li>Accompagner l'adoption des outils d'intelligence artificielle.</li>
               </ul>
             </div>
             <div class="timeline-role-block" data-profiles="tech">
@@ -680,9 +618,6 @@
             </div>
             <div class="timeline-tech" data-variant="all tech">
               <span class="tag">Java 17</span><span class="tag">Spring Boot</span><span class="tag">AWS Lambda</span><span class="tag">SQS</span><span class="tag">DynamoDB</span><span class="tag">Terraform</span><span class="tag">GitLab CI/CD</span><span class="tag">SonarQube</span><span class="tag">Leadership technique</span>
-            </div>
-            <div class="timeline-tech" data-variant="management">
-              <span class="tag">Leadership fonctionnel</span><span class="tag">Mobilisation d'équipe</span><span class="tag">Recrutement</span><span class="tag">Adoption de l'IA</span><span class="tag">Parties prenantes</span>
             </div>
           </div>
         </div>
@@ -703,16 +638,12 @@
               <li>Formation et accompagnement des utilisateurs des projets CAMIS et SYGFR et coaching des équipes.</li>
             </ul>
             <ul class="timeline-tasks" data-variant="management">
-              <li>Transformation numérique de processus métiers dans le transport de marchandises (projet SYGFR) et l'information sur les prix des marchés (projet CAMIS).</li>
-              <li>Analyse des besoins et des pratiques opérationnelles, en coordination avec les parties prenantes.</li>
-              <li>Formation et accompagnement des utilisateurs confrontés à de nouvelles pratiques, et coaching des équipes.</li>
-              <li>Adaptation des solutions aux réalités du terrain.</li>
+              <li>Participé à la conception et au déploiement d'une bourse de fret (projet SYGFR) et d'un système d'information sur les prix des marchés (projet CAMIS).</li>
+              <li>Analysé les besoins et les pratiques de travail avec les parties prenantes.</li>
+              <li>Formé et accompagné les utilisateurs, et coaché les équipes.</li>
             </ul>
             <div class="timeline-tech" data-variant="all tech">
               <span class="tag">Java</span><span class="tag">Spring Boot</span><span class="tag">REST API</span><span class="tag">DevOps</span><span class="tag">Formation des utilisateurs</span>
-            </div>
-            <div class="timeline-tech" data-variant="management">
-              <span class="tag">Transformation numérique</span><span class="tag">Conduite du changement</span><span class="tag">Formation des utilisateurs</span><span class="tag">Coaching</span>
             </div>
           </div>
         </div>
@@ -734,10 +665,8 @@
                 <li>Définition des indicateurs de performance sur les délais; les tableaux de bord ont servi à définir des actions correctives et les prochaines cibles.</li>
               </ul>
               <ul class="timeline-tasks" data-variant="management">
-                <li>Appui au chef de service dans la gestion du service chargé des statistiques et du suivi des délais.</li>
-                <li>Instrumentation du pilotage de la performance : définition des indicateurs et mise en place de deux tableaux de bord Power BI.</li>
-                <li>Identification des dysfonctionnements opérationnels à partir des données.</li>
-                <li>Aide à la décision auprès de la direction : contribution à la définition des actions correctives et des cibles de performance.</li>
+                <li>Secondé le chef de service dans la gestion du service chargé des statistiques et du suivi des délais.</li>
+                <li>Défini les indicateurs de délais et mis en place deux tableaux de bord Power BI.</li>
               </ul>
             </div>
             <div class="timeline-role-block" data-profiles="management">
@@ -752,11 +681,10 @@
                 <li>Communication transversale entre les parties prenantes; organisation de séminaires et de conférences.</li>
               </ul>
               <ul class="timeline-tasks" data-variant="management">
-                <li>Suivi d'un portefeuille de huit projets et de la feuille de route du Bureau de gestion des projets.</li>
-                <li>Analyse critique des budgets préparés par les chefs de projet avant leur validation par le comité, puis suivi de leur exécution.</li>
-                <li>Analyse des risques et suivi des engagements de la Direction technique.</li>
-                <li>Préparation des décisions des comités : tableaux de bord, matrices de risques, comptes rendus et bilans.</li>
-                <li>Représentation de la Direction technique au sein des comités et coordination des parties prenantes.</li>
+                <li>Suivi huit projets et la feuille de route du Bureau de gestion des projets.</li>
+                <li>Analysé les budgets préparés par les chefs de projet avant leur validation par le comité, puis suivi leur exécution.</li>
+                <li>Préparé les séances du comité : tableaux de bord, matrices de risques, comptes rendus et bilans.</li>
+                <li>Représenté la Direction technique au sein des comités liés au commerce extérieur.</li>
               </ul>
             </div>
             <div class="timeline-role-block" data-profiles="tech management">
@@ -769,10 +697,9 @@
                 <li>Suivi de la disponibilité, déploiement des livrables et soutien de deuxième niveau.</li>
               </ul>
               <ul class="timeline-tasks" data-variant="management">
-                <li>Continuité des opérations : supervision des applications et suivi de leur disponibilité.</li>
-                <li>Coordination des échanges avec les partenaires institutionnels lors de l'intégration de nouveaux services.</li>
-                <li>Gouvernance et qualité des données : enrichissement du référentiel des échanges et respect de la confidentialité.</li>
-                <li>Production d'informations utiles aux décisions de la direction générale.</li>
+                <li>Supervisé les applications et les échanges avec les partenaires institutionnels.</li>
+                <li>Enrichi le référentiel des échanges lors de l'intégration de nouveaux services.</li>
+                <li>Extrait des données pour la direction générale, en veillant à leur qualité et à leur confidentialité.</li>
               </ul>
             </div>
             <div class="timeline-role-block" data-profiles="tech">
@@ -786,9 +713,6 @@
             </div>
             <div class="timeline-tech" data-variant="all tech">
               <span class="tag">Java</span><span class="tag">Spring Boot</span><span class="tag">Angular</span><span class="tag">REST API</span><span class="tag">Android</span><span class="tag">iOS</span><span class="tag">Power BI</span><span class="tag">KPI</span><span class="tag">PMO</span>
-            </div>
-            <div class="timeline-tech" data-variant="management">
-              <span class="tag">PMO</span><span class="tag">Suivi budgétaire</span><span class="tag">Gestion des risques</span><span class="tag">Gouvernance des données</span><span class="tag">Indicateurs de performance</span><span class="tag">Power BI</span>
             </div>
           </div>
         </div>
@@ -809,17 +733,12 @@
               <li>Modélisation des applications, analyse des besoins et définition des services et API.</li>
             </ul>
             <ul class="timeline-tasks" data-variant="management">
-              <li>Participation, comme cofondateur, à la création et au lancement d'un produit numérique.</li>
-              <li>Encadrement d'une équipe de huit personnes : cinq collaborateurs directs, un stagiaire et deux prestataires externes.</li>
-              <li>Identification des besoins en ressources, recrutement, évaluation et accompagnement des collaborateurs.</li>
-              <li>Organisation du travail, allocation des ressources et gestion du budget technique.</li>
-              <li>Adaptation des priorités aux contraintes d'une jeune entreprise.</li>
+              <li>Cofondé l'entreprise et participé au lancement de sa plateforme numérique.</li>
+              <li>Encadré une équipe allant jusqu'à huit personnes : cinq collaborateurs directs, un stagiaire et deux prestataires externes.</li>
+              <li>Dirigé les équipes backend, mobile et web, et évalué les collaborateurs.</li>
             </ul>
             <div class="timeline-tech" data-variant="all tech">
               <span class="tag">Java</span><span class="tag">REST API</span><span class="tag">Architecture</span><span class="tag">Gestion d'équipe</span><span class="tag">Budget</span>
-            </div>
-            <div class="timeline-tech" data-variant="management">
-              <span class="tag">Entrepreneuriat</span><span class="tag">Gestion d'équipe</span><span class="tag">Recrutement</span><span class="tag">Budget</span><span class="tag">Innovation produit</span>
             </div>
           </div>
         </div>
@@ -858,13 +777,10 @@
               <li>Intégration d'interfaces web en JavaScript, HTML et CSS.</li>
             </ul>
             <ul class="timeline-tasks" data-variant="all management">
-              <li>Initiative entrepreneuriale personnelle : lors du passage des numéros de téléphone camerounais de huit à neuf chiffres, conception d'une solution de migration des contacts et test de sa commercialisation auprès d'étudiants. Son exploitation s'est ensuite poursuivie au sein de LRI.</li>
+              <li>Initiative personnelle : lors du passage des numéros de téléphone camerounais de huit à neuf chiffres, conception d'une solution de migration des contacts et test de sa commercialisation auprès d'étudiants. Elle a ensuite été reprise au sein de LRI.</li>
             </ul>
             <div class="timeline-tech" data-variant="all tech">
               <span class="tag">Android</span><span class="tag">WordPress</span><span class="tag">CMS</span><span class="tag">Java 7</span><span class="tag">JavaScript</span><span class="tag">HTML</span><span class="tag">CSS</span>
-            </div>
-            <div class="timeline-tech" data-variant="management">
-              <span class="tag">Entrepreneuriat</span><span class="tag">Innovation produit</span><span class="tag">Validation terrain</span>
             </div>
           </div>
         </div>
@@ -873,142 +789,11 @@
     </div>
   </section>
 
-  <section class="section projects-section" id="projects">
+  <section class="section projects-section" id="projects" data-variant="all tech">
     <div class="container">
-      <h2 class="section-title" data-variant="all tech">Mes <span>projets</span></h2>
-      <p class="section-subtitle" data-variant="all tech">Une sélection de projets développés au fil des années</p>
-      <h2 class="section-title" data-variant="management">Réalisations <span>et impacts</span></h2>
-      <p class="section-subtitle" data-variant="management">Leadership, gestion et innovation : des situations concrètes, de l'enjeu au résultat</p>
-      <div class="achievements" data-variant="management">
-        <article class="achievement">
-          <div class="achievement-heading">
-            <h3 class="project-title">Innovation responsable par l'intelligence artificielle</h3>
-            <p class="achievement-domain">Innovation et adoption technologique</p>
-          </div>
-          <div class="achievement-body">
-            <dl class="achievement-facts">
-              <div><dt>Contexte</dt><dd>Projet de réconciliation de données exploitant l'IA, dans un contexte bancaire.</dd></div>
-              <div><dt>Responsabilité</dt><dd>Évaluer la solution, sur le plan technique comme sur le plan économique, et formuler une recommandation.</dd></div>
-              <div><dt>Résultat</dt><dd>La faisabilité technique était établie, mais l'analyse des coûts d'exploitation m'a conduit à recommander de ne pas poursuivre le déploiement.</dd></div>
-            </dl>
-            <details class="achievement-more">
-              <summary>Enjeu, actions et compétences</summary>
-              <dl class="achievement-facts">
-                <div><dt>Enjeu</dt><dd>Distinguer ce qui est techniquement faisable de ce qui est pertinent pour l'organisation.</dd></div>
-                <div><dt>Actions et décisions</dt><dd>Expérimentation de la solution, analyse des coûts d'exploitation, puis recommandation argumentée aux décideurs.</dd></div>
-                <div><dt>Compétences</dt><dd>Discernement · Évaluation économique · Aide à la décision</dd></div>
-              </dl>
-            </details>
-          </div>
-        </article>
-        <article class="achievement">
-          <div class="achievement-heading">
-            <h3 class="project-title">Adoption de l'IA et performance collective</h3>
-            <p class="achievement-domain">Innovation et adoption technologique</p>
-          </div>
-          <div class="achievement-body">
-            <dl class="achievement-facts">
-              <div><dt>Contexte</dt><dd>Équipe de développement souhaitant intégrer des outils d'intelligence artificielle à son travail quotidien.</dd></div>
-              <div><dt>Responsabilité</dt><dd>Accompagner l'équipe dans l'adoption de ces outils, sans lien hiérarchique.</dd></div>
-              <div><dt>Résultat</dt><dd>Des outils d'IA intégrés aux pratiques de développement, d'analyse et de test, grâce à une démarche collective.</dd></div>
-            </dl>
-            <details class="achievement-more">
-              <summary>Enjeu, actions et compétences</summary>
-              <dl class="achievement-facts">
-                <div><dt>Enjeu</dt><dd>Faire évoluer les pratiques de l'équipe en préservant la qualité et l'adhésion de chacun.</dd></div>
-                <div><dt>Actions et décisions</dt><dd>Accompagnement des collaborateurs, partage des connaissances et échanges sur les usages pertinents.</dd></div>
-                <div><dt>Compétences</dt><dd>Leadership transversal · Conduite du changement · Partage des connaissances</dd></div>
-              </dl>
-            </details>
-          </div>
-        </article>
-        <article class="achievement">
-          <div class="achievement-heading">
-            <h3 class="project-title">Pilotage de la performance par les données</h3>
-            <p class="achievement-domain">Performance opérationnelle et aide à la décision</p>
-          </div>
-          <div class="achievement-body">
-            <dl class="achievement-facts">
-              <div><dt>Contexte</dt><dd>Service chargé des statistiques et du suivi des délais au GUCE.</dd></div>
-              <div><dt>Responsabilité</dt><dd>Définir les indicateurs et mettre en place le dispositif décisionnel, en appui au chef de service.</dd></div>
-              <div><dt>Résultat</dt><dd>Les tableaux de bord ont servi à définir des actions correctives et les prochaines cibles de performance.</dd></div>
-            </dl>
-            <details class="achievement-more">
-              <summary>Enjeu, actions et compétences</summary>
-              <dl class="achievement-facts">
-                <div><dt>Enjeu</dt><dd>Donner à la direction une vision factuelle des délais pour orienter ses décisions.</dd></div>
-                <div><dt>Actions et décisions</dt><dd>Comparaison des solutions d'intelligence décisionnelle, définition des indicateurs, mise en place de Power BI et mise en évidence des dysfonctionnements.</dd></div>
-                <div><dt>Compétences</dt><dd>Indicateurs de performance · Analyse de données · Aide à la décision</dd></div>
-              </dl>
-            </details>
-          </div>
-        </article>
-        <article class="achievement">
-          <div class="achievement-heading">
-            <h3 class="project-title">Transformation numérique des activités de transport</h3>
-            <p class="achievement-domain">Transformation numérique et conduite du changement</p>
-          </div>
-          <div class="achievement-body">
-            <dl class="achievement-facts">
-              <div><dt>Contexte</dt><dd>Dématérialisation de documents de transport, dans un secteur aux pratiques de terrain bien établies.</dd></div>
-              <div><dt>Responsabilité</dt><dd>Participer à la conception de la solution et accompagner les utilisateurs dans l'adoption des nouveaux processus.</dd></div>
-              <div><dt>Résultat</dt><dd>Des utilisateurs formés et accompagnés, et une solution adaptée aux réalités du terrain.</dd></div>
-            </dl>
-            <details class="achievement-more">
-              <summary>Enjeu, actions et compétences</summary>
-              <dl class="achievement-facts">
-                <div><dt>Enjeu</dt><dd>Faire adopter de nouveaux processus en tenant compte des habitudes de travail et des résistances au changement.</dd></div>
-                <div><dt>Actions et décisions</dt><dd>Analyse des pratiques métiers, coordination des parties prenantes, formation, coaching et ajustement de la solution.</dd></div>
-                <div><dt>Compétences</dt><dd>Analyse des processus · Conduite du changement · Formation</dd></div>
-              </dl>
-            </details>
-          </div>
-        </article>
-        <article class="achievement">
-          <div class="achievement-heading">
-            <h3 class="project-title">Constitution et développement d'une équipe</h3>
-            <p class="achievement-domain">Leadership et développement des équipes</p>
-          </div>
-          <div class="achievement-body">
-            <dl class="achievement-facts">
-              <div><dt>Contexte</dt><dd>Jeune entreprise numérique cofondée avec des ressources limitées (MyBonWays).</dd></div>
-              <div><dt>Responsabilité</dt><dd>Constituer et encadrer l'équipe technique, organiser son travail et gérer son budget.</dd></div>
-              <div><dt>Résultat</dt><dd>Une équipe de huit personnes constituée et mobilisée autour du lancement d'un produit numérique.</dd></div>
-            </dl>
-            <details class="achievement-more">
-              <summary>Enjeu, actions et compétences</summary>
-              <dl class="achievement-facts">
-                <div><dt>Enjeu</dt><dd>Disposer des compétences nécessaires au produit en respectant les contraintes de l'entreprise.</dd></div>
-                <div><dt>Actions et décisions</dt><dd>Identification des besoins, recrutement, répartition du travail et accompagnement individualisé de la montée en compétences par la formation, le travail collaboratif et un suivi régulier.</dd></div>
-                <div><dt>Compétences</dt><dd>Recrutement · Développement des compétences · Gestion budgétaire</dd></div>
-              </dl>
-            </details>
-          </div>
-        </article>
-        <article class="achievement">
-          <div class="achievement-heading">
-            <h3 class="project-title">Namoony : innovation produit et entrepreneuriat</h3>
-            <p class="achievement-domain">Innovation et adoption technologique</p>
-            <p class="achievement-link"><a href="https://namoony.lyonneldzotang.com/" target="_blank" rel="noopener">Découvrir Namoony</a></p>
-          </div>
-          <div class="achievement-body">
-            <dl class="achievement-facts">
-              <div><dt>Contexte</dt><dd>Les foyers québécois ont besoin de comprendre où va réellement leur argent, jusqu'au détail de leurs achats.</dd></div>
-              <div><dt>Responsabilité</dt><dd>Définir la proposition de valeur et concevoir le produit numérique.</dd></div>
-              <div><dt>Résultat</dt><dd>Une application en ligne, première étape vers un copilote financier familial.</dd></div>
-            </dl>
-            <details class="achievement-more">
-              <summary>Enjeu, actions et compétences</summary>
-              <dl class="achievement-facts">
-                <div><dt>Enjeu</dt><dd>Simplifier le suivi des dépenses pour le rendre accessible au quotidien.</dd></div>
-                <div><dt>Actions et décisions</dt><dd>Conception du produit, intégration de l'IA comme levier de simplification et validation progressive des usages.</dd></div>
-                <div><dt>Compétences</dt><dd>Innovation produit · Entrepreneuriat · Vision produit</dd></div>
-              </dl>
-            </details>
-          </div>
-        </article>
-      </div>
-      <div class="projects-grid" data-variant="all tech">
+      <h2 class="section-title">Mes <span>projets</span></h2>
+      <p class="section-subtitle">Une sélection de projets développés au fil des années</p>
+      <div class="projects-grid">
 
         <!-- Namoony -->
         <div class="project-card" data-profiles="tech management">
@@ -1179,7 +964,141 @@
         </div>
 
       </div>
-      <p class="projects-note" data-variant="management">Mes projets techniques sont présentés à part. <button type="button" class="profile-jump" data-profile-set="tech">Voir le profil Tech</button></p>
+    </div>
+  </section>
+
+  <!-- ========== CREDENTIALS ========== -->
+  <section class="section" id="certifications">
+    <div class="container">
+      <div class="credentials">
+        <h2 class="section-title">Certifications <span>& formation</span></h2>
+        <div class="credentials-columns">
+          <div>
+            <p class="credentials-group-title">Certifications</p>
+            <div class="cert-list">
+              <div class="cert-item" data-profiles="tech">
+                <div class="cert-badge-tile"><img class="cert-badge-img" src="assets/badges/certification-1.png" alt="Badge AWS Solutions Architect Associate" loading="lazy" decoding="async" /></div>
+                <div>
+                  <strong>AWS Certified Solutions Architect — Associate</strong>
+                  <small>Amazon Web Services · Émise en oct. 2025</small>
+                </div>
+              </div>
+              <div class="cert-item" data-profiles="management">
+                <div class="cert-badge-tile"><img class="cert-badge-img" src="assets/badges/certification-2.svg" alt="Badge Google Project Management" loading="lazy" decoding="async" /></div>
+                <div>
+                  <strong>Foundations of Project Management</strong>
+                  <small>Google · Émise en juil. 2023</small>
+                </div>
+              </div>
+              <div class="cert-item" data-profiles="management">
+                <div class="cert-badge-tile"><img class="cert-badge-img" src="assets/badges/certification-3.svg" alt="Badge ITC Supply Chain Management" loading="lazy" decoding="async" /></div>
+                <div>
+                  <strong>Introduction to Supply Chain Management</strong>
+                  <small>ITC SME Trade Academy · Émise en sept. 2020</small>
+                </div>
+              </div>
+              <div class="cert-item" data-profiles="management">
+                <div class="cert-badge-tile"><img class="cert-badge-img" src="assets/badges/certification-4.svg" alt="Badge ITC Trade Flows" loading="lazy" decoding="async" /></div>
+                <div>
+                  <strong>How to Analyse Trade Flows</strong>
+                  <small>ITC SME Trade Academy · Émise en août 2020</small>
+                </div>
+              </div>
+              <div class="cert-item" data-profiles="management">
+                <div class="cert-badge-tile"><img class="cert-badge-img" src="assets/badges/certification-5.svg" alt="Badge ITC Trade Facilitation" loading="lazy" decoding="async" /></div>
+                <div>
+                  <strong>Introduction à l'Accord de l'OMC sur la facilitation des échanges</strong>
+                  <small>ITC SME Trade Academy · Émise en août 2020</small>
+                </div>
+              </div>
+              <div class="cert-item" data-profiles="tech">
+                <div class="cert-badge-tile"><img class="cert-badge-img" src="assets/badges/certification-6.png" alt="Badge AWS Cloud Practitioner" loading="lazy" decoding="async" /></div>
+                <div>
+                  <strong>AWS Certified Cloud Practitioner</strong>
+                  <small>Amazon Web Services · Émise en juil. 2024</small>
+                </div>
+              </div>
+              <div class="cert-item" data-profiles="management">
+                <div class="cert-badge-tile"><img class="cert-badge-img" src="assets/badges/certification-7.svg" alt="Badge Scrum Fundamentals" loading="lazy" decoding="async" /></div>
+                <div>
+                  <strong>Scrum Fundamentals Certified</strong>
+                  <small>Vabro.ai et VMEdu.com · Émise en avr. 2019</small>
+                </div>
+              </div>
+              <div class="cert-item" data-profiles="tech">
+                <div class="cert-badge-tile"><img class="cert-badge-img" src="assets/badges/certification-8.png" alt="Badge Oracle OCP" loading="lazy" decoding="async" /></div>
+                <div>
+                  <strong>Oracle Certified Professional</strong>
+                  <small>Java SE 7 Programmer · Oracle · Émise en juin 2015</small>
+                </div>
+              </div>
+              <div class="cert-item" data-profiles="tech">
+                <div class="cert-badge-tile"><img class="cert-badge-img" src="assets/badges/certification-9.png" alt="Badge Oracle OCA" loading="lazy" decoding="async" /></div>
+                <div>
+                  <strong>Oracle Certified Associate</strong>
+                  <small>Java SE 7 Programmer · Oracle · Émise en mars 2015</small>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div>
+            <p class="credentials-group-title">Formations académiques</p>
+            <div class="cert-list">
+              <div class="cert-item">
+                <div class="cert-badge-tile cert-badge-tile--icon"><svg class="cert-badge-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5V6a2 2 0 0 1 2-2h13a1 1 0 0 1 1 1v13.5"/><path d="M4 19.5A1.5 1.5 0 0 1 5.5 18H20"/><path d="M8 7h8M8 11h6"/></svg></div>
+                <div>
+                  <strong>Master MIAGE — Méthodes informatiques appliquées à la gestion des entreprises</strong>
+                  <small>Université de Douala · 2020 – 2023 · Mémoire : outil d'aide à la décision pour le suivi de la dématérialisation des procédures du commerce extérieur (Power BI, GUCE)</small>
+                </div>
+              </div>
+              <div class="cert-item">
+                <div class="cert-badge-tile cert-badge-tile--icon"><svg class="cert-badge-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5V6a2 2 0 0 1 2-2h13a1 1 0 0 1 1 1v13.5"/><path d="M4 19.5A1.5 1.5 0 0 1 5.5 18H20"/><path d="M8 7h8M8 11h6"/></svg></div>
+                <div>
+                  <strong>Licence en informatique</strong>
+                  <small>Université de Dschang · 2010 – 2014</small>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CONTACT ========== -->
+  <section class="section" id="contact">
+    <div class="container">
+      <div class="about-contact">
+        <div class="about-contact-intro">
+          <h2 class="about-contact-title">Me contacter</h2>
+          <p>
+            Un projet, une opportunité ou simplement envie d'échanger ? Écrivez-moi, je vous répondrai avec plaisir.
+            Mon CV détaillé est disponible sur demande.
+          </p>
+        </div>
+        <div class="about-contact-links">
+          <div class="contact-primary">
+            <a href="mailto:dtlyonnel@gmail.com" class="btn btn-primary">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              dtlyonnel@gmail.com
+            </a>
+          </div>
+          <div class="contact-secondary">
+            <a href="https://github.com/Coccoonx" target="_blank" rel="noopener" class="contact-link-item">
+              <svg class="icon" width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+              <span>github.com/Coccoonx</span>
+            </a>
+            <a href="https://www.linkedin.com/in/lyonnel-dzotang-tchassen-37bb85104/" target="_blank" rel="noopener" class="contact-link-item">
+              <svg class="icon" width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+              <span>LinkedIn — Lyonnel Dzotang Tchassen</span>
+            </a>
+            <p class="contact-location">
+              <svg class="icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              <span>Québec, Québec, Canada</span>
+            </p>
+          </div>
+        </div>
+      </div>
     </div>
   </section>
 

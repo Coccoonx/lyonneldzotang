@@ -68,7 +68,6 @@ h1, h2, h3 { text-wrap: balance; }
 .hero-profile { display: flex; flex-wrap: wrap; align-items: center; column-gap: 1.25rem; }
 .hero-lead { color: var(--text-secondary); font-size: .95rem; }
 .hero-focus { font: 400 clamp(1.35rem, 2.1vw, 1.75rem)/1.4 var(--font-display); margin-top: .75rem; text-wrap: balance; }
-.hero-keywords { color: var(--text-secondary); margin-top: .5rem; }
 .hero-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem; margin-top: 2rem; }
 .btn { display: inline-flex; min-height: 48px; align-items: center; justify-content: center; gap: .8rem; padding: .8rem 1.3rem; border: 1px solid transparent; text-decoration: none; font-size: .96rem; font-weight: 500; transition: background 220ms ease, color 220ms ease, border-color 220ms ease; }
 .btn-primary { background: var(--text-primary); color: var(--bg); }
@@ -86,6 +85,11 @@ a:hover .arrow { transform: translateX(4px); }
 .about-inner { display: grid; grid-template-columns: 1.15fr 1fr; gap: 6rem; align-items: start; }
 .about-text p:not(.section-subtitle) { color: var(--text-secondary); margin-bottom: 1.25rem; max-width: 70ch; }
 .about-text strong { color: var(--text-primary); font-weight: 600; }
+/* Management has no highlight list: heading and story share the row. */
+html[data-profile='management'] .about-inner { display: block; }
+html[data-profile='management'] .about-text { display: grid; grid-template-columns: 1fr 1.15fr; gap: 0 6rem; }
+html[data-profile='management'] .about-story { padding-top: .75rem; }
+html[data-profile='management'] .about-story p:last-of-type { margin-bottom: 0; }
 .about-highlights { margin-top: -1rem; }
 .highlight-item { display: flex; align-items: flex-start; gap: 1.2rem; padding-block: 1.5rem; border-bottom: 1px solid var(--border); }
 .highlight-item .icon { margin-top: .25rem; }
@@ -111,8 +115,7 @@ a:hover .arrow { transform: translateX(4px); }
 .skill-list { padding-left: 1rem; color: var(--text-secondary); font-size: .95rem; }
 .skill-list li { padding-left: .3rem; margin-bottom: .35rem; }
 .skill-list li::marker { color: var(--primary); font-size: .75em; }
-.credentials { margin-top: 4.5rem; }
-.credentials-title { font: 400 2rem var(--font-display); margin-bottom: 2rem; }
+.credentials .section-title { margin-bottom: 2.5rem; }
 .credentials-columns { display: flex; flex-direction: column; gap: 3rem; }
 .credentials-group-title { color: var(--text-secondary); margin-bottom: 1.25rem; }
 .cert-list { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: 2rem; }
@@ -178,7 +181,6 @@ html[data-profile='management'] [data-variant]:not([data-variant~='management'])
 .project-link:hover { background: var(--bg-soft); border-color: var(--primary); }
 /* Management achievements: facts in view, reasoning in a native disclosure. */
 .achievement { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); column-gap: 3rem; padding-block: 2.75rem; border-top: 1px solid var(--border); }
-.achievement-domain { color: var(--text-secondary); font-size: .9rem; }
 .achievement-link a { display: inline-flex; align-items: center; min-height: 44px; }
 .achievement-facts > div + div { margin-top: 1rem; }
 .achievement-facts dt { font-size: .95rem; font-weight: 600; }
@@ -186,9 +188,9 @@ html[data-profile='management'] [data-variant]:not([data-variant~='management'])
 .achievement-more { margin-top: .75rem; }
 .achievement-more > summary { display: list-item; cursor: pointer; color: var(--primary); padding-block: .6rem; min-height: 44px; width: fit-content; }
 .achievement-more > summary:hover { color: var(--primary-hover); }
-.achievement-more .achievement-facts { padding-top: .5rem; }
-/* Contact, closing the About section. */
-.about-contact { display: grid; grid-template-columns: 1.15fr 1fr; gap: 6rem; margin-top: 4rem; padding-top: 3rem; border-top: 1px solid var(--border); }
+.achievement-more p { color: var(--text-secondary); }
+/* Contact, closing the page. */
+.about-contact { display: grid; grid-template-columns: 1.15fr 1fr; gap: 6rem; }
 .about-contact-title { font: 400 clamp(1.8rem, 3vw, 2.4rem)/1.2 var(--font-display); margin-bottom: 1rem; }
 .about-contact-intro p { color: var(--text-secondary); max-width: 55ch; }
 .contact-primary { margin-bottom: 1.5rem; }
@@ -222,6 +224,7 @@ html[data-profile='management'] [data-variant]:not([data-variant~='management'])
   .hero-inner { column-gap: 3rem; }
   .hero-title { font-size: clamp(2.6rem, 5.2vw, 4rem); }
   .about-inner, .about-contact { gap: 3rem; }
+  html[data-profile='management'] .about-text { column-gap: 3rem; }
   .cert-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .timeline-content { grid-template-columns: 170px minmax(0, 1fr); gap: 0 2rem; }
   .project-card { column-gap: 2rem; }
@@ -249,7 +252,8 @@ html[data-profile='management'] [data-variant]:not([data-variant~='management'])
   .section { padding-block: 4rem; }
   .section-subtitle { margin-bottom: 2rem; }
   .about-inner, .about-contact { grid-template-columns: 1fr; gap: 2rem; }
-  .about-contact { margin-top: 3rem; padding-top: 2.5rem; }
+  html[data-profile='management'] .about-text { grid-template-columns: 1fr; }
+  html[data-profile='management'] .about-story { padding-top: 0; }
   .skills-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .timeline-content { grid-template-columns: 1fr; }
   .timeline-content > * { grid-column: 1; }

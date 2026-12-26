@@ -62,7 +62,11 @@
   const links = [...document.querySelectorAll('.nav-links a')];
   let pending = false;
   function updateActiveLink() {
-    const current = sections.filter(section => section.getBoundingClientRect().top <= 150).pop();
+    const visible = sections.filter(section => section.getClientRects().length);
+    // The last section is too short to reach the top of the window.
+    const atEnd = window.innerHeight + window.scrollY >= root.scrollHeight - 2;
+    const current = atEnd ? visible[visible.length - 1]
+      : visible.filter(section => section.getBoundingClientRect().top <= 150).pop();
     links.forEach(link => {
       const active = current && link.hash === '#' + current.id;
       link.classList.toggle('active', Boolean(active));
@@ -177,6 +181,7 @@
       button.tabIndex = checked ? 0 : -1;
     }));
     if (status) status.textContent = statusText(profile);
+    updateActiveLink(); // sections differ between profiles
     syncUrl(profile);
     if (!fromUser) return;
     try { localStorage.setItem('profile', profile); } catch { /* Choice still works for this visit. */ }
@@ -208,9 +213,12 @@
     });
   });
 
-  // Inline shortcuts such as "See the Tech profile" under Projects.
+  // Inline shortcuts such as "See my engineering projects" under Achievements.
   document.querySelectorAll('[data-profile-set]').forEach(button => button.addEventListener('click', () => {
     applyProfile(button.dataset.profileSet, true);
+    // The button is hidden by the switch: move on to the section it promised.
+    const target = document.getElementById(button.dataset.profileGoto || '');
+    if (target) { target.setAttribute('tabindex', '-1'); target.focus({ preventScroll: true }); target.scrollIntoView(); }
   }));
 
   if (switches.length) applyProfile(root.dataset.profile, false);
